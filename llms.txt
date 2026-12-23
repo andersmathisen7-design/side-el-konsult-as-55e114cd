@@ -1,0 +1,13 @@
+# EL-Konsult AS
+
+- Bransje: Elektrisk installasjonsarbeid
+- Sted: Dolmøy
+- E-post: post@el-konsult.no
+
+## Tjenester
+
+- Elektrisk installasjon: Arbeid på det faste elektriske anlegget i bygg, fra en elektrobedrift på Dolmøy.
+
+## Om nettsiden
+
+Laget av Nettsideferdig (https://nettsideferdig.no/).
